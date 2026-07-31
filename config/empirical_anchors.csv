@@ -1,0 +1,13 @@
+parametro,valor,fonte,nota
+media_ansiedade_br,3.99,Brazilian ECR-R aggregate used in the article,Mean attachment anxiety; verify bibliographic citation in the manuscript
+dp_ansiedade_br,1.37,Brazilian ECR-R aggregate used in the article,Standard deviation of attachment anxiety
+media_evitacao_br,2.20,Brazilian ECR-R aggregate used in the article,Mean attachment avoidance
+dp_evitacao_br,1.09,Brazilian ECR-R aggregate used in the article,Standard deviation of attachment avoidance
+harkins_adocoes_malsucedidas_n,21,Harkins (2014),Number of unsuccessful adoptions used to anchor the reference disruption rate
+harkins_amostra_total_n,113,Harkins (2014),Total sample used to anchor the reference disruption rate
+harkins_b_sucesso_ansiedade_total,-0.040,Harkins (2014),Logistic coefficient for adoption success
+harkins_se_sucesso_ansiedade_total,0.018,Harkins (2014),Standard error
+harkins_dp_ansiedade_total,24.81,Harkins (2014),Standard deviation of total anxiety score
+harkins_b_sucesso_evitacao_total,-0.030,Harkins (2014),Logistic coefficient for adoption success
+harkins_se_sucesso_evitacao_total,0.021,Harkins (2014),Standard error
+harkins_dp_evitacao_total,21.56,Harkins (2014),Standard deviation of total avoidance score

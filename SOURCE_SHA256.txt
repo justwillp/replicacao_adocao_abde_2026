@@ -1,0 +1,1 @@
+16d48f5c82c6edb5ed43803d8a7dc4141064c20fe1dd8df4512ec0393bfb67a5  source/analise_adocao_original.R

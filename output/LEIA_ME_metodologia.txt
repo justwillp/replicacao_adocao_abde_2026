@@ -1,0 +1,19 @@
+ANÁLISE INTEGRADA DO MATCHING ADOTIVO
+
+1. A condição de Hall e a simulação geral utilizam marginais observadas por faixa etária.
+2. A idade aceita é interpretada como idade máxima admitida pelo pretendente.
+3. A simulação não reconstrói a compatibilidade conjunta por idade, irmãos, raça, deficiência, saúde e localização.
+4. A fila orientada pelos adultos é um benchmark estilizado e não reproduz literalmente o procedimento do SNA.
+5. Em cada repetição ECR, as quatro políticas são aplicadas à mesma população de crianças, famílias e cuidadores.
+6. As comparações com a política aleatória são pareadas dentro da mesma repetição e do mesmo cenário.
+7. O cenário ECR central usa médias agregadas disponíveis para o Brasil; não representa especificamente os pretendentes à adoção.
+8. Ansiedade e evitação são mantidas como dimensões contínuas; estilos categóricos não são critérios eliminatórios.
+9. Famílias com dois cuidadores podem formar nenhuma, uma ou duas relações seguras; a probabilidade de duas relações seguras permanece resultado explícito.
+10. Os efeitos padronizados de ansiedade e evitação no risco de ruptura são transportados da regressão ECR-R de Harkins (2014).
+11. A taxa de 21 adoções malsucedidas em 113 casos ancora apenas o risco da família e criança de referência; não é uma estimativa brasileira.
+12. As probabilidades de relação segura entram na qualidade do contrato, mas não novamente na equação de ruptura, evitando dupla contagem do ECR.
+13. Necessidade regulatória, formação de relação segura e efeito do suporte permanecem parâmetros estruturais submetidos a sensibilidade.
+14. O suporte está sujeito a capacidade agregada; sua oferta reduz o orçamento disponível para os pares seguintes.
+15. As magnitudes devem ser apresentadas como contrafactuais condicionais, não previsões individuais ou efeitos causais para o Brasil.
+16. A ECR deve orientar preparação, suporte e acompanhamento, não exclusão automática de pretendentes.
+17. A especificação principal usa a distribuição brasileira agregada; diferenças por sexo podem ser examinadas em robustez posterior.

@@ -1,0 +1,21 @@
+Package: adoptionmatchingreplication
+Type: Project
+Title: Replication Files for Adoption Matching Simulations
+Version: 0.1.0
+Authors@R: person("AUTHOR", "NAME", role = c("aut", "cre"), email = "author@example.com")
+Description: Reproducible code and locally included aggregate data for the adoption matching simulations.
+License: file LICENSE
+Encoding: UTF-8
+Imports:
+    digest,
+    dplyr,
+    fs,
+    here,
+    janitor,
+    MASS,
+    purrr,
+    readr,
+    scales,
+    tibble,
+    tidyr,
+    tidyverse
